@@ -1,2 +1,2 @@
 # paytrack
-AI-Powered Invoice &amp; Payment Reminder - PRD
+AI-Powered Invoice &amp; Payment Reminder
